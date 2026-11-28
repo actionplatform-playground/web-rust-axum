@@ -1,0 +1,18 @@
+[project]
+name = "web-rust-axum"
+type = "web"
+stack = "rust"
+template = "axum"
+ci = "github"
+language = "rust"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-rust-axum"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
