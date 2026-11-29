@@ -1,6 +1,6 @@
 [package]
 name = "web_rust_axum"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2021"
 description = ""
 repository = "https://github.com/actionplatform-playground/web-rust-axum"
